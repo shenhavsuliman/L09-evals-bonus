@@ -2,6 +2,7 @@
 
 תרגיל הבונוס של שיעור 9 בקורס "בינה מלאכותית יוצרת / AI Agents & Vibe Coding" (ד"ר יורם סגל).
 מגישה: שנהב סולימן. עבודה אישית, כנדרש בבונוס.
+**הבונוס מוגש לשיפור הציון של מטלה 1.**
 מבוסס על תרגיל הכיתה: [L09-evals-translation-loop](https://github.com/shenhavsuliman/L09-evals-translation-loop).
 
 **הסיכום והמסקנות: [evals.md](evals.md).**
