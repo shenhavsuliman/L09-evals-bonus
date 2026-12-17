@@ -33,13 +33,15 @@ def main() -> None:
             mean, sd = g[col].mean(), g[col].std()
             x = mean.index * 100 + (i - 1) * 0.8           # tiny offset so the bars do not hide
             ax.errorbar(x, mean, yerr=sd, marker="o", capsize=3, label=label, color=color)
+        for lvl, n in g.size().items():                     # n under every point (blocked loops are missing)
+            ax.annotate(f"n={n}", (lvl * 100, -0.02), ha="center", fontsize=7, color="dimgray")
         ax.set_title(f"{kind} noise")
         ax.set_xlabel("noise level (%)")
         ax.set_xticks([0, 10, 20, 30, 40, 50])
         ax.grid(alpha=0.3)
     axes[0].set_ylabel("score (0-1): mean +- sd")
     axes[0].set_ylim(-0.05, 1.1)
-    axes[1].legend(loc="lower left")
+    axes[1].legend(loc="upper right")
     n_texts, n_seeds = df["text"].nunique(), df["seed"].nunique()
     planned = n_texts * 11 * n_seeds
     fig.suptitle(f"Translation loop quality vs noise - {len(df)} of {planned} loops "

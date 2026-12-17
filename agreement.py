@@ -26,6 +26,9 @@ def cohen_kappa(x: list[bool], y: list[bool]) -> float:
 def main() -> None:
     a, b = labels("a"), labels("b")
     ids = sorted(set(a) & set(b), key=int)
+    if not ids:
+        raise SystemExit(f"no rows labelled by both labellers yet (A: {len(a)}, B: {len(b)}) - "
+                         "fill human_kept in results/human_b.csv first")
     x, y = [a[i] for i in ids], [b[i] for i in ids]
     agree = sum(p == q for p, q in zip(x, y)) / len(ids)
     kappa = cohen_kappa(x, y)

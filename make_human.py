@@ -1,6 +1,6 @@
 """make_human.py (bonus) - blind labelling sheets: 40 loops, no score or judge column.
 
-Picks 40 loops with seed 1, spread over all noise levels and texts. Writes:
+Picks 40 loops (sampling rng seeded with 1 - not a noise seed), spread over all noise levels and texts. Writes:
   results/human_a.csv, results/human_b.csv   - one per labeller, labelled separately
   results/human-sheet.md                     - the same 40 pairs, easy to read
 Usage: python make_human.py

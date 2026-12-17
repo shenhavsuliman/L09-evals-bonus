@@ -38,6 +38,20 @@ def main() -> None:
     cost_h = sum(float(haiku[k]["cost_usd"]) for k in both)
     verdict = ("we reject H0 (p<0.05): the sonnet judge is more accurate" if p < 0.05 else
                "we cannot reject H0 - no accuracy advantage for sonnet was proven")
+    discordant = sum(d != 0 for d in diffs)
+    cm_lines = ["", "confusion vs human (positive = meaning kept):  TP FP FN TN  prec  rec"]
+    for name, judged in (("sonnet", sonnet), ("haiku", haiku)):
+        pred = [judged[key(h)]["meaning_preserved"] == "True" for h in human]
+        tp = sum(p_ and t for p_, t in zip(pred, truth))
+        fp = sum(p_ and not t for p_, t in zip(pred, truth))
+        fn = sum(not p_ and t for p_, t in zip(pred, truth))
+        tn = len(truth) - tp - fp - fn
+        prec = tp / (tp + fp) if tp + fp else 0
+        rec = tp / (tp + fn) if tp + fn else 0
+        cm_lines.append(f"  {name:<44}{tp:>2} {fp:>2} {fn:>2} {tn:>2}  {prec:.2f}  {rec:.2f}")
+    power = (f"power: only {discordant} rows differ between the judges, so the smallest possible "
+             f"one-sided p is 1/2^{discordant} = {0.5 ** discordant:.3f}"
+             + (" - this test could not reach p < 0.05 at all" if 0.5 ** discordant >= 0.05 else ""))
     text = "\n".join([
         "H0: the sonnet judge is not more accurate than the haiku judge",
         f"human-labelled rows: {len(human)}",
@@ -45,7 +59,8 @@ def main() -> None:
         f"diff {statistics.mean(diffs):+.2f}   p = {p:.3f}   effect size {effect:.2f}",
         f"the two judges agree on meaning_preserved in {same:.0%} of {len(both)} loops",
         f"judge cost on {len(both)} loops: sonnet ${cost_s:.2f}, haiku ${cost_h:.2f}",
-        f"Conclusion: {verdict}."])
+        power,
+        f"Conclusion: {verdict}.", *cm_lines])
     (ROOT / "results" / "ab-judge.md").write_text("```\n" + text + "\n```\n", encoding="utf-8")
     print(text)
 
