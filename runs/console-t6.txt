@@ -1,0 +1,35 @@
+0 loops already in A.csv, 33 to run
+[  1/33] t6 none 0.0 seed 43 cos 0.98 judge 4 OK $0.0117
+[  2/33] t6 char 0.1 seed 42 cos 0.80 judge 2 FAIL $0.0115
+[  3/33] t6 none 0.0 seed 42 cos 0.96 judge 4 OK $0.0118
+[  4/33] t6 none 0.0 seed 44 cos 0.76 judge 4 OK $0.0162
+[  5/33] t6 char 0.2 seed 42 cos 0.91 judge 2 FAIL $0.0120
+[  6/33] t6 char 0.1 seed 43 cos 0.88 judge 2 FAIL $0.0127
+[  7/33] t6 char 0.1 seed 44 cos 0.89 judge 2 FAIL $0.0127
+[  8/33] t6 char 0.2 seed 43 cos 0.94 judge 1 FAIL $0.0127
+[  9/33] t6 char 0.2 seed 44 cos 0.85 judge 1 FAIL $0.0122
+[ 10/33] t6 char 0.3 seed 43 cos 0.76 judge 1 FAIL $0.0122
+[ 11/33] t6 char 0.3 seed 42 cos 0.94 judge 1 FAIL $0.0132
+[ 12/33] t6 char 0.3 seed 44 cos 0.78 judge 1 FAIL $0.0126
+[ 13/33] t6 char 0.4 seed 43 cos 0.75 judge 1 FAIL $0.0122
+[ 14/33] t6 char 0.4 seed 42 cos 0.84 judge 1 FAIL $0.0134
+[ 15/33] t6 char 0.5 seed 42 cos 0.70 judge 1 FAIL $0.0130
+[ 16/33] t6 char 0.4 seed 44 cos 0.81 judge 1 FAIL $0.0137
+[ 17/33] t6 char 0.5 seed 43 cos 0.57 judge 1 FAIL $0.0122
+[ 18/33] t6 char 0.5 seed 44 cos 0.72 judge 1 FAIL $0.0123
+[ 19/33] t6 word 0.1 seed 43 cos 0.79 judge 2 FAIL $0.0113
+[ 20/33] t6 word 0.1 seed 42 cos 0.87 judge 2 FAIL $0.0121
+[ 21/33] t6 word 0.2 seed 42 cos 0.74 judge 1 FAIL $0.0120
+[ 22/33] t6 word 0.1 seed 44 cos 0.86 judge 2 FAIL $0.0121
+[ 23/33] t6 word 0.2 seed 43 cos 0.78 judge 1 FAIL $0.0124
+[ 24/33] t6 word 0.3 seed 42 cos 0.72 judge 1 FAIL $0.0118
+[ 25/33] t6 word 0.2 seed 44 cos 0.58 judge 1 FAIL $0.0132
+[ 26/33] t6 word 0.3 seed 43 cos 0.32 judge 1 FAIL $0.0126
+[ 27/33] t6 word 0.4 seed 43 cos 0.32 judge 1 FAIL $0.0114
+[ 28/33] t6 word 0.4 seed 42 cos 0.62 judge 1 FAIL $0.0127
+[ 29/33] t6 word 0.3 seed 44 cos 0.62 judge 1 FAIL $0.0135
+[ 30/33] t6 word 0.4 seed 44 cos 0.54 judge 1 FAIL $0.0126
+[ 31/33] t6 word 0.5 seed 42 cos 0.49 judge 1 FAIL $0.0128
+[ 32/33] t6 word 0.5 seed 44 cos 0.37 judge 1 FAIL $0.0123
+[ 33/33] t6 word 0.5 seed 43 cos 0.40 judge 1 FAIL $0.0131
+A.csv: 33 loops, 0 errors this run - 213k tokens in - $0.41 total

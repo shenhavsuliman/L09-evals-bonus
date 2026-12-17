@@ -1,0 +1,199 @@
+33 loops already in A.csv, 165 to run
+[  1/165] t1 none 0.0 seed 43 cos 0.85 judge 1 FAIL $0.0098
+[  2/165] t1 char 0.1 seed 42 cos 0.98 judge 5 OK $0.0106
+[  3/165] t1 none 0.0 seed 44 cos 0.96 judge 3 FAIL $0.0103
+[  4/165] t1 none 0.0 seed 42 cos 0.98 judge 4 OK $0.0107
+[  5/165] t1 char 0.1 seed 44 cos 0.95 judge 3 OK $0.0109
+[  6/165] t1 char 0.1 seed 43 cos 0.98 judge 5 OK $0.0108
+[  7/165] t1 char 0.2 seed 42 cos 0.96 judge 3 OK $0.0109
+[  8/165] t1 char 0.2 seed 43 cos 0.94 judge 3 FAIL $0.0107
+[  9/165] t1 char 0.2 seed 44 cos 0.94 judge 2 FAIL $0.0107
+[ 10/165] t1 char 0.3 seed 42 cos 0.92 judge 3 FAIL $0.0110
+[ 11/165] t1 char 0.3 seed 44 cos 0.91 judge 3 FAIL $0.0111
+[ 12/165] t1 char 0.3 seed 43 cos 0.94 judge 3 FAIL $0.0115
+[ 13/165] t1 char 0.4 seed 42 cos 0.97 judge 3 OK $0.0117
+[ 14/165] t1 char 0.4 seed 44 cos 0.93 judge 3 OK $0.0116
+[ 15/165] t1 char 0.5 seed 42 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[ 16/165] t1 char 0.4 seed 43 cos 0.77 judge 3 FAIL $0.0121
+[ 17/165] t1 char 0.5 seed 43 cos 0.76 judge 1 FAIL $0.0132
+[ 18/165] t1 char 0.5 seed 44 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[ 19/165] t1 word 0.1 seed 42 cos 0.75 judge 2 FAIL $0.0115
+[ 20/165] t1 word 0.1 seed 43 cos 0.83 judge 1 FAIL $0.0120
+[ 21/165] t1 word 0.2 seed 42 cos 0.59 judge 1 FAIL $0.0117
+[ 22/165] t1 word 0.1 seed 44 cos 0.98 judge 3 FAIL $0.0124
+[ 23/165] t1 word 0.2 seed 43 cos 0.55 judge 1 FAIL $0.0123
+[ 24/165] t1 word 0.2 seed 44 cos 0.69 judge 1 FAIL $0.0127
+[ 25/165] t1 word 0.3 seed 42 cos 0.38 judge 1 FAIL $0.0118
+[ 26/165] t1 word 0.3 seed 44 cos 0.47 judge 1 FAIL $0.0127
+[ 27/165] t1 word 0.3 seed 43 cos 0.95 judge 2 FAIL $0.0126
+[ 28/165] t1 word 0.4 seed 43 cos 0.37 judge 1 FAIL $0.0134
+[ 29/165] t1 word 0.4 seed 42 cos 0.51 judge 1 FAIL $0.0132
+[ 30/165] t1 word 0.5 seed 42 cos 0.12 judge 1 FAIL $0.0102
+[ 31/165] t2 none 0.0 seed 42 cos 0.98 judge 5 OK $0.0104
+[ 32/165] t1 word 0.4 seed 44 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[ 33/165] t1 word 0.5 seed 43 cos -0.15 judge 1 FAIL $0.0098
+[ 34/165] t1 word 0.5 seed 44 cos 0.39 judge 1 FAIL $0.0107
+[ 35/165] t2 none 0.0 seed 44 cos 0.97 judge 4 OK $0.0101
+[ 36/165] t2 none 0.0 seed 43 cos 0.92 judge 3 OK $0.0111
+[ 37/165] t2 char 0.1 seed 43 cos 0.93 judge 2 FAIL $0.0105
+[ 38/165] t2 char 0.1 seed 42 cos 0.90 judge 3 OK $0.0100
+[ 39/165] t2 char 0.1 seed 44 cos 0.94 judge 3 OK $0.0104
+[ 40/165] t2 char 0.2 seed 43 cos 0.14 judge 1 FAIL $0.0095
+[ 41/165] t2 char 0.2 seed 42 cos 0.89 judge 2 FAIL $0.0106
+[ 42/165] t2 char 0.2 seed 44 cos 0.78 judge 2 FAIL $0.0110
+[ 43/165] t2 char 0.3 seed 42 cos 0.93 judge 2 FAIL $0.0111
+[ 44/165] t2 char 0.3 seed 44 cos 0.80 judge 2 FAIL $0.0110
+[ 45/165] t2 char 0.3 seed 43 cos 0.64 judge 2 FAIL $0.0112
+[ 46/165] t2 char 0.4 seed 42 cos 0.89 judge 2 FAIL $0.0117
+[ 47/165] t2 char 0.4 seed 43 cos 0.67 judge 1 FAIL $0.0120
+[ 48/165] t2 char 0.4 seed 44 cos 0.71 judge 2 FAIL $0.0115
+[ 49/165] t2 char 0.5 seed 42 cos 0.85 judge 2 FAIL $0.0125
+[ 50/165] t2 word 0.1 seed 42 cos 0.74 judge 1 FAIL $0.0112
+[ 51/165] t2 word 0.1 seed 43 cos 0.98 judge 5 OK $0.0106
+[ 52/165] t2 char 0.5 seed 43 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[ 53/165] t2 char 0.5 seed 44 cos 0.62 judge 1 FAIL $0.0134
+[ 54/165] t2 word 0.1 seed 44 cos 0.92 judge 1 FAIL $0.0120
+[ 55/165] t2 word 0.2 seed 42 cos 0.67 judge 1 FAIL $0.0116
+[ 56/165] t2 word 0.2 seed 43 cos 0.63 judge 1 FAIL $0.0119
+[ 57/165] t2 word 0.2 seed 44 cos 0.62 judge 1 FAIL $0.0122
+[ 58/165] t2 word 0.3 seed 43 cos 0.86 judge 1 FAIL $0.0107
+[ 59/165] t2 word 0.3 seed 42 cos 0.67 judge 1 FAIL $0.0124
+[ 60/165] t2 word 0.3 seed 44 cos 0.69 judge 1 FAIL $0.0124
+[ 61/165] t2 word 0.4 seed 42 cos 0.48 judge 1 FAIL $0.0120
+[ 62/165] t2 word 0.4 seed 43 cos 0.86 judge 2 FAIL $0.0109
+[ 63/165] t2 word 0.5 seed 42 cos 0.48 judge 1 FAIL $0.0124
+[ 64/165] t2 word 0.4 seed 44 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[ 65/165] t2 word 0.5 seed 43 cos 0.38 judge 1 FAIL $0.0116
+[ 66/165] t3 none 0.0 seed 42 cos 0.75 judge 3 OK $0.0103
+[ 67/165] t2 word 0.5 seed 44 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[ 68/165] t3 none 0.0 seed 43 cos 0.72 judge 3 FAIL $0.0098
+[ 69/165] t3 none 0.0 seed 44 cos 0.87 judge 5 OK $0.0097
+[ 70/165] t3 char 0.1 seed 42 cos 0.69 judge 3 OK $0.0103
+[ 71/165] t3 char 0.1 seed 43 cos 0.84 judge 4 OK $0.0105
+[ 72/165] t3 char 0.1 seed 44 cos 0.80 judge 4 OK $0.0105
+[ 73/165] t3 char 0.2 seed 42 cos 0.85 judge 4 OK $0.0104
+[ 74/165] t3 char 0.2 seed 43 cos 0.55 judge 1 FAIL $0.0104
+[ 75/165] t3 char 0.2 seed 44 cos 0.72 judge 2 FAIL $0.0104
+[ 76/165] t3 char 0.3 seed 42 cos 0.78 judge 3 OK $0.0110
+[ 77/165] t3 char 0.3 seed 43 cos 0.77 judge 4 OK $0.0103
+[ 78/165] t3 char 0.3 seed 44 cos 0.76 judge 2 FAIL $0.0109
+[ 79/165] t3 char 0.4 seed 42 cos 0.87 judge 3 OK $0.0109
+[ 80/165] t3 char 0.4 seed 44 cos 0.74 judge 2 FAIL $0.0108
+[ 81/165] t3 char 0.4 seed 43 cos 0.83 judge 2 FAIL $0.0115
+[ 82/165] t3 char 0.5 seed 42 cos 0.71 judge 3 FAIL $0.0122
+[ 83/165] t3 word 0.1 seed 42 cos 0.68 judge 1 FAIL $0.0109
+[ 84/165] t3 word 0.1 seed 43 cos 0.86 judge 3 FAIL $0.0104
+[ 85/165] t3 char 0.5 seed 43 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[ 86/165] t3 word 0.1 seed 44 cos 0.66 judge 1 FAIL $0.0119
+[ 87/165] t3 char 0.5 seed 44 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[ 88/165] t3 word 0.2 seed 42 cos 0.56 judge 1 FAIL $0.0115
+[ 89/165] t3 word 0.2 seed 44 cos 0.59 judge 1 FAIL $0.0114
+[ 90/165] t3 word 0.3 seed 42 cos 0.10 judge 1 FAIL $0.0100
+[ 91/165] t3 word 0.3 seed 43 cos 0.74 judge 2 FAIL $0.0107
+[ 92/165] t3 word 0.2 seed 43 cos 0.51 judge 1 FAIL $0.0123
+[ 93/165] t3 word 0.4 seed 43 cos 0.73 judge 3 FAIL $0.0105
+[ 94/165] t3 word 0.3 seed 44 cos 0.06 judge 1 FAIL $0.0112
+[ 95/165] t3 word 0.4 seed 44 cos 0.42 judge 1 FAIL $0.0115
+[ 96/165] t3 word 0.4 seed 42 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[ 97/165] t3 word 0.5 seed 42 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[ 98/165] t4 none 0.0 seed 42 cos 0.99 judge 5 OK $0.0104
+[ 99/165] t3 word 0.5 seed 43 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[100/165] t3 word 0.5 seed 44 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[101/165] t4 none 0.0 seed 43 cos 0.97 judge 3 OK $0.0101
+[102/165] t4 none 0.0 seed 44 cos 0.98 judge 5 OK $0.0102
+[103/165] t4 char 0.1 seed 42 cos 0.97 judge 2 OK $0.0104
+[104/165] t4 char 0.1 seed 43 cos 0.93 judge 2 FAIL $0.0105
+[105/165] t4 char 0.1 seed 44 cos 0.99 judge 4 OK $0.0106
+[106/165] t4 char 0.2 seed 42 cos 0.96 judge 2 FAIL $0.0107
+[107/165] t4 char 0.2 seed 43 cos 0.86 judge 1 FAIL $0.0112
+[108/165] t4 char 0.2 seed 44 cos 0.85 judge 2 FAIL $0.0107
+[109/165] t4 char 0.3 seed 42 cos 0.73 judge 1 FAIL $0.0121
+[110/165] t4 char 0.3 seed 43 cos 0.82 judge 1 FAIL $0.0121
+[111/165] t4 char 0.4 seed 42 cos -0.01 judge 1 FAIL $0.0106
+[112/165] t4 char 0.3 seed 44 cos 0.84 judge 2 FAIL $0.0121
+[113/165] t4 char 0.4 seed 43 cos 0.54 judge 1 FAIL $0.0121
+[114/165] t4 char 0.4 seed 44 cos 0.79 judge 1 FAIL $0.0123
+[115/165] t4 char 0.5 seed 43 cos 0.54 judge 1 FAIL $0.0122
+[116/165] t4 char 0.5 seed 42 cos 0.70 judge 1 FAIL $0.0122
+[117/165] t4 char 0.5 seed 44 cos 0.73 judge 1 FAIL $0.0121
+[118/165] t4 word 0.1 seed 42 cos 0.73 judge 1 FAIL $0.0113
+[119/165] t4 word 0.1 seed 43 cos 0.78 judge 1 FAIL $0.0108
+[120/165] t4 word 0.1 seed 44 cos 0.82 judge 1 FAIL $0.0114
+[121/165] t4 word 0.2 seed 42 cos 0.55 judge 1 FAIL $0.0118
+[122/165] t4 word 0.2 seed 43 cos 0.53 judge 1 FAIL $0.0123
+[123/165] t4 word 0.2 seed 44 cos 0.72 judge 1 FAIL $0.0114
+[124/165] t4 word 0.3 seed 42 cos 0.39 judge 1 FAIL $0.0123
+[125/165] t4 word 0.3 seed 43 cos 0.47 judge 1 FAIL $0.0122
+[126/165] t4 word 0.3 seed 44 cos 0.52 judge 1 FAIL $0.0116
+[127/165] t4 word 0.4 seed 42 cos 0.48 judge 1 FAIL $0.0121
+[128/165] t4 word 0.4 seed 43 cos 0.41 judge 1 FAIL $0.0120
+[129/165] t4 word 0.4 seed 44 cos 0.48 judge 1 FAIL $0.0122
+[130/165] t4 word 0.5 seed 43 cos -0.01 judge 1 FAIL $0.0106
+[131/165] t5 none 0.0 seed 42 cos 0.96 judge 4 OK $0.0105
+[132/165] t4 word 0.5 seed 44 cos -0.01 judge 1 FAIL $0.0107
+[133/165] t5 none 0.0 seed 43 cos 0.97 judge 4 OK $0.0105
+[134/165] t5 none 0.0 seed 44 cos 0.91 judge 3 OK $0.0100
+[135/165] t4 word 0.5 seed 42 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[136/165] t5 char 0.1 seed 42 cos 0.87 judge 3 OK $0.0106
+[137/165] t5 char 0.1 seed 43 cos 0.96 judge 3 OK $0.0104
+[138/165] t5 char 0.1 seed 44 cos 0.89 judge 2 OK $0.0108
+[139/165] t5 char 0.2 seed 43 cos 0.94 judge 3 OK $0.0104
+[140/165] t5 char 0.2 seed 42 cos 0.89 judge 2 FAIL $0.0114
+[141/165] t5 char 0.2 seed 44 cos 0.94 judge 2 FAIL $0.0106
+[142/165] t5 char 0.3 seed 42 cos 0.89 judge 2 FAIL $0.0118
+[143/165] t5 char 0.4 seed 42 cos 0.90 judge 3 OK $0.0113
+[144/165] t5 char 0.3 seed 44 cos 0.85 judge 2 FAIL $0.0120
+[145/165] t5 char 0.3 seed 43 cos 0.81 judge 2 FAIL $0.0120
+[146/165] t5 char 0.5 seed 43 cos -0.06 judge 1 FAIL $0.0103
+[147/165] t5 char 0.4 seed 43 cos 0.85 judge 2 FAIL $0.0124
+[148/165] t5 char 0.5 seed 42 cos 0.67 judge 1 FAIL $0.0113
+[149/165] t5 char 0.4 seed 44 cos 0.91 judge 2 FAIL $0.0127
+[150/165] t5 word 0.1 seed 43 cos 0.88 judge 3 OK $0.0110
+[151/165] t5 word 0.1 seed 42 cos 0.79 judge 1 FAIL $0.0117
+[152/165] t5 word 0.1 seed 44 cos 0.96 judge 2 FAIL $0.0111
+[153/165] t5 word 0.2 seed 42 cos 0.62 judge 1 FAIL $0.0118
+[154/165] t5 char 0.5 seed 44 cos 0.79 judge 1 FAIL $0.0138
+[155/165] t5 word 0.2 seed 43 cos 0.61 judge 1 FAIL $0.0121
+[156/165] t5 word 0.2 seed 44 cos 0.68 judge 1 FAIL $0.0117
+[157/165] t5 word 0.3 seed 42 cos 0.45 judge 1 FAIL $0.0120
+[158/165] t5 word 0.4 seed 42 cos 0.81 judge 1 FAIL $0.0106
+[159/165] t5 word 0.3 seed 44 cos 0.51 judge 1 FAIL $0.0115
+[160/165] t5 word 0.3 seed 43 cos 0.32 judge 1 FAIL $0.0126
+[161/165] t5 word 0.4 seed 43 cos 0.40 judge 1 FAIL $0.0122
+[162/165] t5 word 0.5 seed 43 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[163/165] t5 word 0.4 seed 44 cos 0.31 judge 1 FAIL $0.0124
+[164/165] t5 word 0.5 seed 42 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+[165/165] t5 word 0.5 seed 44 ERROR claude failed after 3 tries: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: ht
+A.csv: 182 loops, 16 errors this run - 1178k tokens in - $2.10 total
