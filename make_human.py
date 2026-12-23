@@ -1,7 +1,7 @@
-"""make_human.py (bonus) - blind labelling sheets: 40 loops, no score or judge column.
+"""make_human.py (bonus) - labelling sheets: 40 loops, no score or judge column.
 
 Picks 40 loops (sampling rng seeded with 1 - not a noise seed), spread over all noise levels and texts. Writes:
-  results/human_a.csv, results/human_b.csv   - one per labeller, labelled separately
+  results/human_a.csv, results/human_b.csv   - one per labelling round
   results/human-sheet.md                     - the same 40 pairs, easy to read
 Usage: python make_human.py
 """
@@ -15,6 +15,8 @@ N = 40
 
 
 def main() -> None:
+    if (ROOT / "results" / "human_a.csv").exists():
+        raise SystemExit("results/human_a.csv exists - move it away first, or its labels would be lost")
     finals = {}
     for line in open(ROOT / "runs" / "log-A.jsonl", encoding="utf-8"):
         r = json.loads(line)

@@ -1,6 +1,6 @@
 """ab_test.py - paired permutation test: is version B better than version A?
 
-H0: B is not better than A. Pairs by (text, noise, level). 10,000 random sign flips,
+H0: B is not better than A. Pairs by (text, noise, level, seed). 10,000 random sign flips,
 seed 0, one-sided p. Runs on judge_score and on cosine_sim.
 Usage: python ab_test.py   -> results/ab.md
 """
@@ -15,7 +15,7 @@ N_PERM = 10_000
 
 def load(version: str) -> dict:
     rows = csv.DictReader(open(ROOT / "results" / f"{version}.csv", encoding="utf-8"))
-    return {(r["text"], r["noise"], r["level"]): r for r in rows}
+    return {(r["text"], r["noise"], r["level"], r["seed"]): r for r in rows}
 
 
 def permutation_test(diffs: list[float], seed: int = 0) -> float:

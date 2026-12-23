@@ -1,6 +1,6 @@
 ```
-rows labelled by both: 40
-labeller A says kept: 9, labeller B says kept: 9
+rows labelled in both rounds: 40
+round 1 says kept: 9, round 2 says kept: 9
 agreement: 100%
 Cohen's kappa: 1.00
 disagreements (ids): none

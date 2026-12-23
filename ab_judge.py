@@ -2,7 +2,7 @@
 
 One change only: the judge model. Same finals, same prompt.
 H0: the sonnet judge is not more accurate than the haiku judge (against the human labels).
-Paired permutation test on per-row correctness (1 = judge agrees with labeller A), 10,000 sign
+Paired permutation test on per-row correctness (1 = judge agrees with labelling round 1), 10,000 sign
 flips, seed 0, one-sided p; effect size = mean diff / sd diff. Also: agreement between the two
 judges on all loops, and the cost of each judge.
 Usage: python ab_judge.py   -> results/ab-judge.md
@@ -56,7 +56,7 @@ def main() -> None:
         "H0: the sonnet judge is not more accurate than the haiku judge",
         f"human-labelled rows: {len(human)}",
         f"accuracy vs human   sonnet {statistics.mean(s_ok):.2f}   haiku {statistics.mean(h_ok):.2f}",
-        f"diff {statistics.mean(diffs):+.2f}   p = {p:.3f}   effect size {effect:.2f}",
+        f"diff {statistics.mean(diffs):+.3f}   p = {p:.3f}   effect size {effect:.2f}",
         f"the two judges agree on meaning_preserved in {same:.0%} of {len(both)} loops",
         f"judge cost on {len(both)} loops: sonnet ${cost_s:.2f}, haiku ${cost_h:.2f}",
         power,

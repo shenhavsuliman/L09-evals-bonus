@@ -6,6 +6,7 @@ Usage:
 """
 import argparse
 import random
+import sys
 import re
 
 KEYBOARD_ROWS = ["qwertyuiop", "asdfghjkl", "zxcvbnm",
@@ -74,6 +75,7 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--demo", metavar="FILE")
     a = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")
     if a.demo:
         text = open(a.demo, encoding="utf-8").read().strip()
         for kind in ("char", "word"):

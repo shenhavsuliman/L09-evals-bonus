@@ -1,4 +1,4 @@
-"""agreement.py - do the two human labellers agree? Agreement % and Cohen's kappa.
+"""agreement.py - do the two labelling rounds (same person) agree? Agreement % and Cohen's kappa.
 
 kappa = (p_observed - p_chance) / (1 - p_chance): 1 = full agreement, 0 = no better than chance.
 Usage: python agreement.py   -> results/agreement.md
@@ -27,14 +27,14 @@ def main() -> None:
     a, b = labels("a"), labels("b")
     ids = sorted(set(a) & set(b), key=int)
     if not ids:
-        raise SystemExit(f"no rows labelled by both labellers yet (A: {len(a)}, B: {len(b)}) - "
+        raise SystemExit(f"no rows labelled in both rounds yet (round 1: {len(a)}, round 2: {len(b)}) - "
                          "fill human_kept in results/human_b.csv first")
     x, y = [a[i] for i in ids], [b[i] for i in ids]
     agree = sum(p == q for p, q in zip(x, y)) / len(ids)
     kappa = cohen_kappa(x, y)
     disagree = [i for i in ids if a[i] != b[i]]
-    text = (f"rows labelled by both: {len(ids)}\n"
-            f"labeller A says kept: {sum(x)}, labeller B says kept: {sum(y)}\n"
+    text = (f"rows labelled in both rounds: {len(ids)}\n"
+            f"round 1 says kept: {sum(x)}, round 2 says kept: {sum(y)}\n"
             f"agreement: {agree:.0%}\n"
             f"Cohen's kappa: {kappa:.2f}\n"
             f"disagreements (ids): {', '.join(disagree) or 'none'}")
