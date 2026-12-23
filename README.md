@@ -17,7 +17,7 @@
 - **גם בלי רעש יש פיזור:** אותו טקסט שלוש פעמים קיבל מהשופט 1, 3 ו-4 – לכן חזרות.
 - **סף cosine:** 0.944, באמצע בין התרגום השבור הגבוה ביותר (0.937) לתרגום הטוב הבא (0.951). אף תרגום שבור לא עובר, אבל 5 מ-9 הטובים נפסלים – cosine מתאים רק כמסנן ראשון.
 - **A/B שני – שופט sonnet מול haiku:** הסכמה עם התיוג 1.00 מול 0.93, p = 0.126 – היתרון לא הוכח, ו-haiku זול פי 14.
-- **10/90 (חלוקת העלות בין המוצר לבדיקה):** 84% מהעלות היא בדיקה.
+- **10/90 (חלוקת העלות בין המוצר לבדיקה):** 84% מהעלות היא בדיקה, אבל במדגם שנמדד לפי תפקיד היא רק כ-25% מהדקות ו-30% מטוקני הקלט.
 - **עקביות התיוג:** 40/40, kappa 1.00 (הסכמה בניכוי מקריות) – אותה מתייגת בשני סבבים (test-retest), לא שני אנשים; המגבלות – סעיף 6 ב-[evals.md](evals.md).
 
 ## צילומי מסך וגרפים
@@ -44,9 +44,10 @@ threshold.py            סריקת ספי cosine 0.60–0.99 מול התיוג, 
 agreement.py            אחוז הסכמה ו-Cohen's kappa בין שני סבבי התיוג
 rejudge.py, ab_judge.py מבחן A/B שני: אותם תרגומים, שופט haiku במקום sonnet
 ab_test.py              מבחן permutation מתרגיל הכיתה (ab_judge.py משתמש בפונקציה שלו)
+role_usage.py           טוקנים ודקות לפי תפקיד (מוצר מול בדיקה), על מדגם
 llm.py, judge_tools.py   קריאת claude -p נקייה; cosine ו-Levenshtein
 versions/, .claude/     ההנחיות של המתרגמים והשופט
-results/                A.csv, A-judge-haiku.csv, blocked.csv, threshold.md, ab-judge.md, ab-class.md, agreement.md, גרפים
+results/                A.csv, A-judge-haiku.csv, blocked.csv, ab.md (שני המבחנים), ab-judge.md, ab-class.md, threshold.md, agreement.md, role-usage.md, גרפים
 runs/                   log-A.jsonl (כל טקסט ביניים), פלטי הטרמינל
 ```
 
@@ -62,6 +63,7 @@ uv run threshold.py
 python rejudge.py
 python ab_judge.py
 python agreement.py
+uv run role_usage.py                        # 48 קריאות
 ```
 
 ## שימוש בבינה מלאכותית
